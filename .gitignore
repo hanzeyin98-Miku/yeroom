@@ -1,0 +1,10 @@
+build/
+node_modules/
+/Yeroom/
+.env
+.env.*
+*.dpapi
+*.jks
+*.keystore
+*.apk
+*.idsig
